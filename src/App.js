@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="app">
       <ProfileCard
-        name="Monideepa Das"
+        name="Sneha Jha"
         role="Frontend Developer"
         about="Passionate about building clean UI with React and CSS. Loves open source and community work."
         image="https://i.pravatar.cc/150?img=32"
